@@ -685,7 +685,7 @@ export const App: React.FC = () => {
           </a>
 
           <p className="footer-copyright">
-            <span>© {new Date().getFullYear() <= 2026 ? '2026' : `2026-${String(new Date().getFullYear()).slice(-2)}`} Kuber Bassi</span>
+            <span>© {new Date().getFullYear() <= 2026 ? '2026' : `2026-${String(new Date().getFullYear()).slice(-2)}`} <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>Kuber Bassi</a></span>
             <span className="footer-separator" aria-hidden="true">
               /
             </span>
