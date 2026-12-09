@@ -1,6 +1,6 @@
 # Third-party attributions
 
-InkScript's MIT license applies to InkScript's original code. It does not replace or override the licenses for third-party fonts, icons, or packages listed here.
+InkScript's AGPL-3.0-only license applies to InkScript's original code. It does not replace or override the licenses for third-party fonts, icons, or packages listed here.
 
 ## Fonts loaded from Google Fonts
 
@@ -28,7 +28,7 @@ The full Noto Sans Devanagari OFL 1.1 notice is included in [`public/fonts/OFL-N
 
 Direct npm dependencies use their own package licenses. The installed versions of React, React DOM, Vite, Tailwind CSS, jsPDF, Motion, Hugeicons, and their React/Vite plugins are MIT-licensed; TypeScript is Apache-2.0-licensed. The lockfile records the dependency graph, and each package's published license file remains authoritative.
 
-The installed dependency tree also includes packages under Apache-2.0, BSD-3-Clause, CC-BY-4.0, MPL-2.0, 0BSD, ISC, and dual-license terms. These include build-time/browser-data packages such as `caniuse-lite` (CC-BY-4.0), `lightningcss` (MPL-2.0), `source-map-js` (BSD-3-Clause), and `tslib` (0BSD). Their package license files and notices must be retained when those packages are redistributed; this project does not relicense them under MIT.
+The installed dependency tree also includes packages under Apache-2.0, BSD-3-Clause, CC-BY-4.0, MPL-2.0, 0BSD, ISC, and dual-license terms. These include build-time/browser-data packages such as `caniuse-lite` (CC-BY-4.0), `lightningcss` (MPL-2.0), `source-map-js` (BSD-3-Clause), and `tslib` (0BSD). Their package license files and notices must be retained when those packages are redistributed; their own license terms continue to apply.
 
 ## Project acknowledgment
 

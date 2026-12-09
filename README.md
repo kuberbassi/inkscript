@@ -47,9 +47,12 @@ npm run build
 
 ## License
 
-InkScript's original code is licensed under the MIT License. Third-party fonts, icons, and packages retain their own licenses and notices; see [ATTRIBUTION.md](./ATTRIBUTION.md). Noto Sans Devanagari is licensed under the SIL Open Font License 1.1 and is loaded from Google Fonts.
+InkScript's original code is licensed under AGPL-3.0-only. Third-party fonts, icons, and packages retain their own licenses and notices; see [ATTRIBUTION.md](./ATTRIBUTION.md). Noto Sans Devanagari is licensed under the SIL Open Font License 1.1 and is loaded from Google Fonts.
 
 ### Hindi input
 
 The Hindi font option uses Unicode Devanagari. Legacy Kruti Dev keyboard-encoded text is not converted automatically; convert it to Unicode before pasting.
 
+
+
+Copyright © 2026 Kuber Bassi. Original project source code is licensed under the [GNU Affero General Public License v3.0 only](LICENSE). Third-party components and assets retain their own licenses and notices.
