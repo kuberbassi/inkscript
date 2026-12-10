@@ -647,43 +647,22 @@ export const App: React.FC = () => {
         }`}
       >
         <div className="site-footer-inner">
-          <a
-            className="footer-signature"
-            href="https://kuberbassi.com"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Kuber Bassi website"
-          >
-            <span className="footer-mark" aria-hidden="true">
-              KB
-            </span>
-            <span className="footer-credit">
-              <span>Crafted by</span>
-              <strong>Kuber Bassi</strong>
-            </span>
-          </a>
-
           <p className="footer-copyright">
             <span>© {new Date().getFullYear() <= 2026 ? '2026' : `2026-${String(new Date().getFullYear()).slice(-2)}`} <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>Kuber Bassi</a></span>
-            <span className="footer-separator" aria-hidden="true">
-              /
-            </span>
-            <span>InkScript</span>
           </p>
 
           <nav className="footer-links" aria-label="Footer links">
-            <a href="https://kuberbassi.com" target="_blank" rel="noreferrer">
-              kuberbassi.com
-              <i className="ph ph-arrow-up-right" aria-hidden="true"></i>
-            </a>
             <a
               href="https://github.com/kuberbassi/inkscript"
               target="_blank"
               rel="noreferrer"
+              aria-label="InkScript repository on GitHub"
+              title="GitHub repository"
             >
               <i className="ph ph-github-logo" aria-hidden="true"></i>
-              Repository
-              <i className="ph ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:me@kuberbassi.com" aria-label="Email Kuber Bassi" title="Email Kuber Bassi">
+              <i className="ph ph-envelope-simple" aria-hidden="true"></i>
             </a>
           </nav>
         </div>
