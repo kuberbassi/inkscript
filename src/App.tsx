@@ -3,11 +3,13 @@ import { ControlPanel } from './components/ControlPanel';
 import { DrawModal } from './components/DrawModal';
 import { OutputGallery } from './components/OutputGallery';
 import { Toolbar } from './components/Toolbar';
+import Aurora from './components/reactbits/Aurora';
 import { CallChipStatus } from './components/reactbits/CallChip';
 import ClickSpark from './components/reactbits/ClickSpark';
 import WarmTooltip, { WarmTooltipGroup } from './components/reactbits/WarmTooltip';
 import {
   DEFAULT_INITIAL_HTML,
+  getAuroraStopsForInk,
   getThemeTokens,
   SHEET_GEOMETRY,
   STORAGE_KEYS
@@ -76,6 +78,11 @@ export const App: React.FC = () => {
   const tokens = useMemo(
     () => getThemeTokens(settings.darkMode),
     [settings.darkMode]
+  );
+
+  const auroraStops = useMemo(
+    () => getAuroraStopsForInk(settings.inkColor),
+    [settings.inkColor]
   );
 
   // Load initial editor content once
@@ -422,6 +429,19 @@ export const App: React.FC = () => {
       duration={420}
       easing="ease-out"
     >
+      <div className="aurora-top-banner" aria-hidden="true">
+        <Aurora
+          colorStops={auroraStops}
+          amplitude={0.85}
+          blend={0.55}
+          speed={0.75}
+          height={0.55}
+          opacity={tokens.auroraOpacity}
+          lightMode={!settings.darkMode}
+          mouseInteraction
+        />
+      </div>
+
       <main className="studio-main">
         <WarmTooltipGroup delay={300} warmWindow={400}>
           <header className="app-header">

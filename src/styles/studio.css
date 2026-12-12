@@ -1021,7 +1021,8 @@ button:disabled {
   align-items: center;
   justify-content: center;
   gap: 14px;
-  text-align: left;
+  flex-direction: column;
+  text-align: center;
   color: var(--label-color);
 }
 
