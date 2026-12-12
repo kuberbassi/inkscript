@@ -567,6 +567,7 @@ export const App: React.FC = () => {
                   onHeading1={handleToolbarHeading1}
                 />
 
+                <p className="sheet-scroll-hint">Swipe sideways to see the full sheet</p>
                 <div className="flex-1 page-container">
                   <div className="sheet-zoom-stage">
                     <div className="sheet-canvas-stage">

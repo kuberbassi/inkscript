@@ -707,6 +707,8 @@ button:disabled {
   width: 400px;
 }
 
+.sheet-scroll-hint { display: none; }
+
 .left-margin-and-content {
   min-height: 100%;
   position: relative;
@@ -1409,7 +1411,7 @@ button:disabled {
     padding: 24px 0 0 0 !important;
   }
   .customizer-grid-3 {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .customizer-grid-2 {
     grid-template-columns: 1fr;
@@ -1426,6 +1428,12 @@ button:disabled {
   .footer-links { gap: 2px; }
   .app-header { gap: 16px; }
   .header-brand { min-width: 0; }
+  .customizer-grid-3, .customizer-grid-2 { grid-template-columns: 1fr; }
+  .customizer-card-header { flex-wrap: wrap; gap: 8px 12px; }
+  .customizer-card-title { min-width: 0; }
+  .customizer-reset-btn { white-space: nowrap; min-height: 36px; }
+  .customizer-badge { line-height: 1.4; }
+  .output-empty-state { padding: 20px 4px; }
 }
 
 /* Keep the fixed-size sheet scrollable without clipping its controls on phones. */
@@ -1436,4 +1444,6 @@ button:disabled {
   .editor-toolbar { overflow-x: auto; }
   .toolbar-pill-group { min-width: max-content; gap: 2px; }
   .page-container { min-width: 0; max-width: 100%; }
+  .sheet-scroll-hint { display: block; margin: 0 0 8px; color: var(--label-color); font-size: 0.72rem; }
+  .page-container { overscroll-behavior-x: contain; scrollbar-width: thin; }
 }
