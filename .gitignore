@@ -3,3 +3,10 @@ dist/
 .vite/
 *.tsbuildinfo
 .DS_Store
+
+# Local AI agent instructions & skills
+AGENTS.md
+AGENT.md
+CLAUDE.md
+.agents/
+.claude/
