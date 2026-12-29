@@ -1,0 +1,20 @@
+# InkScript
+
+> InkScript is a free, open-source web tool by Kuber Bassi that converts typed notes and Markdown into clean, realistic handwritten A4 notebook pages with high-resolution PNG and PDF export.
+
+## Official Links
+- Website: https://inkscript.kuberbassi.com/
+- Full LLM Summary: https://inkscript.kuberbassi.com/llms-full.txt
+- GitHub Repository: https://github.com/kuberbassi/inkscript
+- Creator Website: https://kuberbassi.com
+
+## Core Capabilities
+- **Live Sheet Preview & Pop-Up View**: Edit directly on ruled A4 notebook sheets in real time.
+- **High-Resolution Canvas 2D Export**: Crisp PNGs (up to 6× scale) and full A4 PDF export aligned precisely to ruled lines.
+- **Custom Fonts & Languages**: Multiple handwriting fonts, custom `.ttf`/`.otf` uploads, and Noto Sans Devanagari for Hindi.
+- **Diagrams & Sketch Pad**: Drop in images (with ink-color tinting) or draw sketches directly.
+- **Smart Paste**: Preserves headings, bold/underline formatting, and bullet lists from Notion, Google Docs, or ChatGPT.
+
+## About the Creator
+Built by **Kuber Bassi** (New Delhi, India) · [kuberbassi.com](https://kuberbassi.com) · [me@kuberbassi.com](mailto:me@kuberbassi.com).
+- License: AGPL-3.0-only

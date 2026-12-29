@@ -1,0 +1,26 @@
+# InkScript — Full Technical Overview
+
+Canonical website: https://inkscript.kuberbassi.com/
+Source repository: https://github.com/kuberbassi/inkscript
+License: AGPL-3.0-only
+
+## Overview
+
+InkScript converts digital notes and Markdown into natural-looking handwritten A4 sheets directly in the browser using Canvas 2D rendering, avoiding alignment drift and slow exports.
+
+## Features
+
+- Live notebook sheet preview and enlarged pop-up editor.
+- Custom margins, top/left rules, ruled line toggling, and synchronized line spacing.
+- Handwriting font library, custom `.ttf`/`.otf` font uploads, and Unicode Hindi (`Noto Sans Devanagari`) support.
+- Tunable ink colors, font size, word spacing, and letter spacing.
+- Image/diagram import with optional ink-tint matching plus built-in sketch pad.
+- Smart paste preserving headings, bold/underline, and bullet points.
+- High-resolution PNG export (up to 6× scale) and multi-page A4 PDF export.
+
+## About the Creator
+
+Built by **Kuber Bassi**, an independent software engineer and music producer based in New Delhi, India.
+- Portfolio: https://kuberbassi.com
+- GitHub: https://github.com/kuberbassi
+- Email: me@kuberbassi.com
